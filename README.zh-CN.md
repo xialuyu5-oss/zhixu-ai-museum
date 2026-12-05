@@ -2,6 +2,8 @@
 
 # 知序 AI 科技馆 · 能力与选择
 
+> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
+
 [English](README.md) | [日本語](README.ja.md) | **简体中文** | [Deutsch](README.de.md)
 
 **一座可以阅读、操作和思考的线上 AI 科技馆。由 Codex（GPT-6 Astra）完成设计与开发。**

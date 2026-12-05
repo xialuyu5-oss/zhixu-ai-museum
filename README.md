@@ -2,6 +2,8 @@
 
 # ZhiXu AI Science Museum · Capabilities & Choices
 
+> **Joint participation.** ChatGPT, Grok Build, Devin, and Antigravity worked on this project together. The maintainer set the goals, reviewed the results, and decided what to keep. This is an independent project, not an official product of OpenAI, xAI, Cognition, or Google.
+
 **English** | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md)
 
 **An interactive online AI science museum for reading, hands-on experimentation, and critical reflection. Designed and built with Codex (GPT-6 Astra).**
