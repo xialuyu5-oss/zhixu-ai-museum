@@ -1,10 +1,19 @@
-![知序 AI 科技馆：能力与选择 — Built with Codex · GPT-6 Astra](assets/github/cover-future.jpg)
-
 # 知序 AI 科技馆 · 能力与选择
 
-> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
+[English](README.md) · **简体中文** · [日本語](README.ja.md) · **[作品集](https://crazysop.github.io/projects/zhixu-ai-museum/?lang=zh-CN)**<br>
+[Deutsch](README.de.md)
 
-[English](README.md) | [日本語](README.ja.md) | **简体中文** | [Deutsch](README.de.md)
+<a href="https://crazysop.github.io/projects/zhixu-ai-museum/?lang=zh-CN"><img align="right" src=".github/rootseeker.png" width="80" alt="知序 AI 科技馆"></a>
+
+`在线体验` · HTML · JavaScript · v0.16.0
+
+**沿六幕展览、12 个概念展柜和 108 篇档案文章，探索 AI 如何做出判断。**
+
+第一次参观可从概念展柜开始。展馆提供八种界面语言，选择保存在当前浏览器。
+
+[在线体验](https://xialuyu5-oss.github.io/zhixu-ai-museum/) · [语言设置实现](src/i18n.js)
+
+![知序 AI 科技馆：能力与选择 — Built with Codex · GPT-6 Astra](assets/github/cover-future.jpg)
 
 **一座可以阅读、操作和思考的线上 AI 科技馆。由 Codex（GPT-6 Astra）完成设计与开发。**
 
@@ -162,3 +171,11 @@ Node.js 用于开发检查，访客运行不依赖 Node。字体子集制作是�
 新闻快照和馆藏中的产品信息、价格等带有时间背景，使用前应回到原始来源核验。联网更新须主动运行服务或更新工具；静态网页本身不会抓取外部订阅源。
 
 字体许可和内容来源说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，验证范围见 [docs/validation.md](docs/validation.md)。仓库公开不代表为全部原创内容授予额外的开源再许可；本版本暂未指定原创部分的开源许可证。
+
+---
+
+> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
+
+---
+
+[← RootSeeker · 全部作品](https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.zh-CN.md)

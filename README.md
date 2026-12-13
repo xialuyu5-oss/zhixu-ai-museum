@@ -1,10 +1,19 @@
-![ZhiXu AI Science Museum: Capabilities & Choices — Built with Codex · GPT-6 Astra](assets/github/cover-future.jpg)
-
 # ZhiXu AI Science Museum · Capabilities & Choices
 
-> **Joint participation.** ChatGPT, Grok Build, Devin, and Antigravity worked on this project together. The maintainer set the goals, reviewed the results, and decided what to keep. This is an independent project, not an official product of OpenAI, xAI, Cognition, or Google.
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **[Gallery](https://crazysop.github.io/projects/zhixu-ai-museum/)**<br>
+[Deutsch](README.de.md)
 
-**English** | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md)
+<a href="https://crazysop.github.io/projects/zhixu-ai-museum/"><img align="right" src=".github/rootseeker.png" width="80" alt="ZhiXu AI Museum"></a>
+
+`Online` · HTML · JavaScript · v0.16.0
+
+**Explore how AI makes decisions across six acts, twelve exhibits and 108 archive articles.**
+
+Start with a concept exhibit. The museum opens in Chinese on first visit; choose English in its language menu. Your choice is saved locally.
+
+[Visit site](https://xialuyu5-oss.github.io/zhixu-ai-museum/) · [Language settings](src/i18n.js)
+
+![ZhiXu AI Science Museum: Capabilities & Choices — Built with Codex · GPT-6 Astra](assets/github/cover-future.jpg)
 
 **An interactive online AI science museum for reading, hands-on experimentation, and critical reflection. Designed and built with Codex (GPT-6 Astra).**
 
@@ -96,3 +105,11 @@ python -B -m unittest discover -s tests -p "test_*.py" -v
 ## Notices & Scope
 
 See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for font licenses and source attributions, and [docs/validation.md](docs/validation.md) for verification scope.
+
+---
+
+> **Joint participation.** ChatGPT, Grok Build, Devin, and Antigravity worked on this project together. The maintainer set the goals, reviewed the results, and decided what to keep. This is an independent project, not an official product of OpenAI, xAI, Cognition, or Google.
+
+---
+
+[← RootSeeker · All projects](https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.md)

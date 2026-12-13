@@ -1,10 +1,19 @@
-![知序 AI 科学館：能力と選択 — Built with Codex · GPT-6 Astra](assets/github/cover-future.jpg)
-
 # 知序 AI 科学館 · 能力と選択
 
-> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+[English](README.md) · [简体中文](README.zh-CN.md) · **日本語** · **[作品集](https://crazysop.github.io/projects/zhixu-ai-museum/?lang=ja)**<br>
+[Deutsch](README.de.md)
 
-[English](README.md) | **日本語** | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md)
+<a href="https://crazysop.github.io/projects/zhixu-ai-museum/?lang=ja"><img align="right" src=".github/rootseeker.png" width="80" alt="知序 AI 科学館"></a>
+
+`オンライン` · HTML · JavaScript · v0.16.0
+
+**全 6 幕、12 の概念展示、108 本の資料記事を通して AI の判断の仕組みを探ります。**
+
+初回は中国語です。館内の言語メニューで日本語を選ぶと、次回も同じブラウザーで設定が引き継がれます。
+
+[サイトを開く](https://xialuyu5-oss.github.io/zhixu-ai-museum/) · [言語設定の実装](src/i18n.js)
+
+![知序 AI 科学館：能力と選択 — Built with Codex · GPT-6 Astra](assets/github/cover-future.jpg)
 
 **読み、触れ、考えるためのオンライン AI 科学館。Codex（GPT-6 Astra）により設計・開発。**
 
@@ -56,3 +65,11 @@ python -B -m unittest discover -s tests -p "test_*.py" -v
 ```
 
 フォントライセンスおよび出典については [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)、検証範囲については [docs/validation.md](docs/validation.md) を参照してください。
+
+---
+
+> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+
+---
+
+[← RootSeeker · すべての作品](https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.ja.md)
